@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=eWsupSDQUUk
+
 # Finance Capstone Project
 
 This project analyzes a small business loan dataset using Python.
